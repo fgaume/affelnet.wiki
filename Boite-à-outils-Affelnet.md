@@ -1,5 +1,3 @@
-# Boite à outils Affelnet
-
 Plus d'informations sur l'outil via [cet article](https://fgaume.medium.com/simulateur-affelnet-2022-aa3e7393f5cb)
 ou plus généralement sur [mes articles sur Affelnet](https://fgaume.medium.com)
 
